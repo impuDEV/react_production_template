@@ -1,4 +1,4 @@
-# react_base_template
+# react_production_template
 Шаблон преднастроенного проекта React приложения для быстрого старта разработки
 
 ## Сборщик проекта

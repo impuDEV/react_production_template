@@ -1,18 +1,18 @@
 {
-	"name": "react_base_template",
+	"name": "react_production_template",
 	"version": "0.1.0",
 	"description": "Шаблон преднастроенного проекта React приложения для быстрого старта разработки",
 	"keywords": [
 		"react",
 		"template"
 	],
-	"homepage": "https://github.com/impuDEV/react_base_template#readme",
+	"homepage": "https://github.com/impuDEV/react_production_template#readme",
 	"bugs": {
-		"url": "https://github.com/impuDEV/react_base_template/issues"
+		"url": "https://github.com/impuDEV/react_production_template/issues"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/impuDEV/react_base_template.git"
+		"url": "git+https://github.com/impuDEV/react_production_template.git"
 	},
 	"license": "MIT",
 	"author": "impuDEV <impudev@gmail.com>",
